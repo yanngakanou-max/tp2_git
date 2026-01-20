@@ -1,0 +1,117 @@
+   body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+   }
+   .bloc {
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+    max-width: 33%;
+    background: #fff;         
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+
+.bloc img {
+    width: 100%;              
+    height: auto;
+    display: block;           
+    margin-bottom: 15px;      
+    border-radius: 8px;       
+}
+
+   .container
+    { 
+       font-family: 'Roboto';
+        display: flex;
+        gap: 10px; 
+    }
+
+   
+ .footer {
+    background: #666; 
+    color: white;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.footer-col {
+    width: 22%;
+    min-width: 220px;
+    margin-bottom: 30px;
+}
+
+.footer-col h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.payment-icons img,
+.logos img {
+    height: 30px;
+    margin-right: 10px;
+    opacity: 0.9;
+}
+
+.separator {
+    width: 60px;
+    height: 2px;
+    background: white;
+    margin: 15px 0;
+    opacity: 0.5;
+}
+
+.big-number {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.link {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #e60000; 
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b30000;
+}
